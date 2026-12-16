@@ -1,3 +1,10 @@
+## [1.2.2](https://github.com/acapiv1337/portfolio-website/compare/v1.2.1...v1.2.2) (2026-12-16)
+
+
+### Bug Fixes
+
+* **profile:** cache-bust the avatar URL ([4c7a9d1](https://github.com/acapiv1337/portfolio-website/commit/4c7a9d11bdfe7df5652468f29acea2028c06b831))
+
 ## [1.2.1](https://github.com/acapiv1337/portfolio-website/compare/v1.2.0...v1.2.1) (2026-09-18)
 
 
