@@ -1,8 +1,8 @@
 <template>
   <aside :class="['sidebar', { 'sidebar--open': isOpen }]">
     <div class="sidebar-header">
-      <a href="/profile.jpg" target="_blank" rel="noopener noreferrer">
-        <img src="/profile.jpg" alt="Muhammad Amirul Asyraf" class="sidebar-avatar" />
+      <a href="/profile.jpg?v=20261216" target="_blank" rel="noopener noreferrer">
+        <img src="/profile.jpg?v=20261216" alt="Muhammad Amirul Asyraf" class="sidebar-avatar" />
       </a>
       <p class="sidebar-name">Muhammad Amirul Asyraf bin Roslan</p>
     </div>
